@@ -1,0 +1,21 @@
+<!--pages/sounds/sounds.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">静 音</text>
+    <text class="subtitle">点击开始，再点停止</text>
+  </view>
+
+  <view class="grid">
+    <view
+      class="sound-item {{playingId === item.id ? 'playing' : ''}}"
+      wx:for="{{sounds}}"
+      wx:key="id"
+      data-id="{{item.id}}"
+      bindtap="onSelect"
+    >
+      <text class="sound-emoji">{{item.emoji}}</text>
+      <text class="sound-name">{{item.name}}</text>
+      <text class="sound-status" wx:if="{{playingId === item.id}}">播放中</text>
+    </view>
+  </view>
+</view>

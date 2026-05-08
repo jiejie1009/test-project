@@ -1,0 +1,31 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">禅</text>
+    <text class="subtitle">{{today}}</text>
+  </view>
+
+  <view class="quote-card card">
+    <text class="quote-text">{{quote}}</text>
+    <text class="quote-hint">下拉换一句</text>
+  </view>
+
+  <view class="menu">
+    <view class="menu-item" bindtap="goBreathing">
+      <text class="menu-icon">🫁</text>
+      <text class="menu-label">呼吸</text>
+    </view>
+    <view class="menu-item" bindtap="goSounds">
+      <text class="menu-icon">🎵</text>
+      <text class="menu-label">静音</text>
+    </view>
+    <view class="menu-item" bindtap="goMeditation">
+      <text class="menu-icon">⏲</text>
+      <text class="menu-label">冥想</text>
+    </view>
+  </view>
+
+  <view class="footer">
+    <text>呼吸之间，便是修行</text>
+  </view>
+</view>

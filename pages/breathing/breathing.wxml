@@ -1,0 +1,20 @@
+<!--pages/breathing/breathing.wxml-->
+<view class="container">
+  <view class="info">
+    <text class="phase">{{phaseName}}</text>
+    <text class="count" wx:if="{{running}}">{{countdown}}</text>
+  </view>
+
+  <view class="circle-wrap">
+    <view class="circle" style="transform: scale({{scale}}); transition: transform {{phaseName === '吸气' ? 4 : (phaseName === '呼气' ? 8 : 0)}}s ease-in-out;"></view>
+  </view>
+
+  <view class="control">
+    <button class="btn {{running ? 'btn-ghost' : ''}}" bindtap="toggle">
+      {{running ? '停 止' : '开 始'}}
+    </button>
+    <text class="round" wx:if="{{running}}">第 {{round}} 轮</text>
+  </view>
+
+  <text class="tips">4 秒吸气 · 7 秒屏息 · 8 秒呼气</text>
+</view>

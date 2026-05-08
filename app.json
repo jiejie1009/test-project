@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/breathing/breathing",
+    "pages/sounds/sounds",
+    "pages/meditation/meditation"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#F5F1E8",
+    "navigationBarTitleText": "禅",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F1E8"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

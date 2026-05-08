@@ -1,0 +1,78 @@
+/* pages/index/index.wxss */
+
+.header {
+  margin-top: 40rpx;
+  margin-bottom: 80rpx;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header .title {
+  font-size: 72rpx;
+  letter-spacing: 12rpx;
+  font-weight: 300;
+}
+
+.quote-card {
+  margin-top: 20rpx;
+  padding: 80rpx 50rpx;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 240rpx;
+  justify-content: center;
+}
+
+.quote-text {
+  font-size: 36rpx;
+  line-height: 1.8;
+  letter-spacing: 4rpx;
+  color: #2C2C2C;
+}
+
+.quote-hint {
+  margin-top: 40rpx;
+  font-size: 22rpx;
+  color: #b8b8b8;
+  letter-spacing: 2rpx;
+}
+
+.menu {
+  margin-top: 100rpx;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30rpx;
+}
+
+.menu-item:active {
+  opacity: 0.6;
+}
+
+.menu-icon {
+  font-size: 64rpx;
+}
+
+.menu-label {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+  letter-spacing: 4rpx;
+  color: #5a5a5a;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 120rpx;
+  font-size: 24rpx;
+  color: #b8b8b8;
+  letter-spacing: 4rpx;
+}

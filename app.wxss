@@ -1,0 +1,61 @@
+/**app.wxss**/
+
+page {
+  background-color: #F5F1E8;
+  color: #2C2C2C;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  font-size: 32rpx;
+  line-height: 1.6;
+}
+
+.container {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 60rpx 50rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: 44rpx;
+  letter-spacing: 8rpx;
+  color: #2C2C2C;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #8a8a8a;
+  letter-spacing: 2rpx;
+  margin-top: 16rpx;
+}
+
+.card {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  box-sizing: border-box;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.04);
+}
+
+.btn {
+  display: inline-block;
+  padding: 20rpx 60rpx;
+  border-radius: 60rpx;
+  background: #7A9E7E;
+  color: #FFFFFF;
+  font-size: 30rpx;
+  letter-spacing: 4rpx;
+  border: none;
+}
+
+.btn::after {
+  border: none;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #2C2C2C;
+  border: 1rpx solid #2C2C2C;
+}

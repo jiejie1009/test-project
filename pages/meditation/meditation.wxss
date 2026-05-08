@@ -1,0 +1,47 @@
+/* pages/meditation/meditation.wxss */
+
+.header {
+  margin-top: 40rpx;
+  margin-bottom: 60rpx;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer {
+  margin: 80rpx 0;
+  font-size: 140rpx;
+  font-weight: 200;
+  letter-spacing: 8rpx;
+  color: #2C2C2C;
+  font-family: -apple-system, BlinkMacSystemFont, monospace;
+}
+
+.duration-list {
+  display: flex;
+  justify-content: center;
+  gap: 24rpx;
+  margin-bottom: 80rpx;
+  flex-wrap: wrap;
+}
+
+.duration-item {
+  padding: 16rpx 36rpx;
+  border: 1rpx solid #c8c8c8;
+  border-radius: 40rpx;
+  font-size: 26rpx;
+  color: #5a5a5a;
+  letter-spacing: 2rpx;
+}
+
+.duration-item.active {
+  background: #7A9E7E;
+  color: #FFFFFF;
+  border-color: #7A9E7E;
+}
+
+.control {
+  margin-top: auto;
+  padding-top: 40rpx;
+}

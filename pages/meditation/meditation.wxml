@@ -1,0 +1,27 @@
+<!--pages/meditation/meditation.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">冥 想</text>
+    <text class="subtitle" wx:if="{{!running && !finished}}">选择时长，开始静坐</text>
+    <text class="subtitle" wx:if="{{running}}">闭上眼睛，随呼吸而行</text>
+    <text class="subtitle" wx:if="{{finished}}">此刻圆满</text>
+  </view>
+
+  <view class="timer">{{displayTime}}</view>
+
+  <view class="duration-list" wx:if="{{!running}}">
+    <view
+      class="duration-item {{selected === item ? 'active' : ''}}"
+      wx:for="{{durations}}"
+      wx:key="*this"
+      data-min="{{item}}"
+      bindtap="selectDuration"
+    >{{item}} 分</view>
+  </view>
+
+  <view class="control">
+    <button class="btn {{running ? 'btn-ghost' : ''}}" bindtap="toggle">
+      {{running ? '结 束' : (finished ? '再 来 一 次' : '开 始')}}
+    </button>
+  </view>
+</view>
